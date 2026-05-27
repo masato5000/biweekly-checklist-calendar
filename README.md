@@ -3,6 +3,8 @@
 ![GitHub repo size](https://img.shields.io/github/repo-size/<USERNAME>/<REPOSITORY>?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
+> 公開時は `<USERNAME>/<REPOSITORY>` を GitHub の実際のユーザー名とリポジトリ名に置き換えてください。
+
 2週間ごとの周期を自動管理し、テーマ別のチェックリストとリアルタイムカレンダービューで進捗を可視化するWindows向けPythonアプリです。
 
 ## 概要
