@@ -11,4 +11,4 @@ authors = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/<USERNAME>/<REPOSITORY>"
+Homepage = "https://github.com/masato5000/biweekly-checklist-calendar"
