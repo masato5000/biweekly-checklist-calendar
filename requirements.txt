@@ -1,0 +1,2 @@
+# No external dependencies required.
+# tkinter is part of the Python standard library and works with Python 3.6+.

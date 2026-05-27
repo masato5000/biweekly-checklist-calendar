@@ -1,0 +1,14 @@
+[project]
+name = "biweekly-checklist-calendar"
+version = "1.0.0"
+description = "2週間管理のチェックリストとカレンダービューを備えたPython GUIアプリ"
+readme = "README.md"
+requires-python = ">=3.6"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name" }
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/<USERNAME>/<REPOSITORY>"
